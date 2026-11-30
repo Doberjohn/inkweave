@@ -26,18 +26,18 @@
     "check:design": "node scripts/check-design-tokens.mjs"
   },
   "dependencies": {
-    "@sentry/react": "^11.10.0",
-    "@supabase/auth-js": "^2.118.0",
-    "@supabase/postgrest-js": "^2.118.0",
+    "@sentry/react": "^11.16.0",
+    "@supabase/auth-js": "^2.119.2",
+    "@supabase/postgrest-js": "^2.119.2",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
+    "@vercel/speed-insights": "^2.1.0",
     "inkweave-synergy-engine": "workspace:*",
     "inkweave-ui": "workspace:*",
-    "posthog-js": "^1.444.0",
+    "posthog-js": "^1.453.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-loading-skeleton": "^3.5.0",
-    "react-router-dom": "^7.18.5"
+    "react-router-dom": "^7.18.6"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
